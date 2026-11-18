@@ -162,7 +162,7 @@ if ( $page_post_category ) {
 										<a href="/blog/" class="font-head font-semibold   |  ">View	All <i class="fa-regular fa-angle-right"></i></a>
 									</div>
 									<?php
-									echo '<ul class="dps-grid-3max cards-ic" data-cat="' . $page_post_category->slug . '">';
+									echo '<ul class=" grid gap-4 lg:grid-cols-3 cards-ic" data-cat="' . $page_post_category->slug . '">';
 									while ( $postsQuery->have_posts() ) :
 										$postsQuery->the_post();
 										global $post;

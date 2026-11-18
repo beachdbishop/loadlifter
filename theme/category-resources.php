@@ -117,7 +117,7 @@ function ll_res_query_nope( $heading, $message = 'There are currently no resourc
 					endif;
 					?>
 				</div>
-				<ul class="dps-grid-3max cards-ic">
+				<ul class="grid gap-4 lg:grid-cols-3 cards-ic">
 				<?php
 				while ( $postsQuery->have_posts() ) :
 					$postsQuery->the_post();
@@ -146,7 +146,7 @@ function ll_res_query_nope( $heading, $message = 'There are currently no resourc
 						// endif;
 						?>
 					</div>
-					<ul class="dps-grid-3max cards-ic">
+					<ul class="grid gap-4 lg:grid-cols-3 cards-ic">
 					<?php
 					while ( $reportsQuery->have_posts() ) :
 						$reportsQuery->the_post();
@@ -182,7 +182,7 @@ function ll_res_query_nope( $heading, $message = 'There are currently no resourc
 						?>
 					</div>
 
-					<ul class="dps-grid-3max cards-ic">
+					<ul class="grid gap-4 lg:grid-cols-3 cards-ic">
 					<?php
 					while ( $firminfoQuery->have_posts() ) :
 						$firminfoQuery->the_post();

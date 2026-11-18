@@ -139,7 +139,7 @@ $industriesQuery = new WP_Query( $query_ind_args );
 							?>
 						</div>
 
-						<ul class="dps-grid-4max cards-ic">
+						<ul class="grid gap-4 grid-cols-2 lg:grid-cols-4 cards-ic">
 						<?php
 						while ( $postsQuery->have_posts() ) :
 							$postsQuery->the_post();

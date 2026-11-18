@@ -73,7 +73,7 @@ $archivedEventsQuery = new WP_Query( $query_archived_events_args );
 						// endif;
 						?>
 					</div>
-					<ul class="dps-grid-3max cards-ic">
+					<ul class="grid gap-4 lg:grid-cols-3 cards-ic">
 					<?php
 					while ( $eventsQuery->have_posts() ) :
 						$eventsQuery->the_post();
@@ -100,7 +100,7 @@ $archivedEventsQuery = new WP_Query( $query_archived_events_args );
 								endif;
 								?>
 							</div>
-							<ul class="dps-grid-4max cards-ic">
+							<ul class=" grid gap-4 grid-cols-2 lg:grid-cols-4 cards-ic">
 							<?php
 							while ( $archivedEventsQuery->have_posts() ) :
 								$archivedEventsQuery->the_post();
