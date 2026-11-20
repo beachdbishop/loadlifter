@@ -418,8 +418,7 @@ if ( ! function_exists( 'll_better_page_hero' ) ) :
 
 					<hgroup class="space-y-2  |  lg:space-y-6">
 						<h1
-							class="leading-none text-white tracking-light text-pretty text-shadow-lg/50  |  <?php if ( $maxw == 1 ) { echo esc_attr( ' md:max-w-5xl' ); } ?> lg:text-6xl lg:print:text-xl! print:text-black"
-							style="text-wrap: unset;"
+							class="leading-none text-white tracking-light text-balance text-shadow-lg/50  |  <?php if ( $maxw == 1 ) { echo esc_attr( ' md:max-w-5xl' ); } ?> lg:text-6xl lg:print:text-xl! print:text-black"
 						>
 							<?php echo esc_html( $h1 ); ?>
 						</h1>
