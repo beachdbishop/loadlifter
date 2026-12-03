@@ -193,7 +193,8 @@ aside .timestamp {
 	--c: #00668e; /* color */
 
 	width: var(--s);
-	aspect-ratio: 1;
+	height: var(--s);
+	/* aspect-ratio: 1; */
 	transition: filter 0.3s ease-in-out;
 }
 .headshot-wrapper img {	z-index: 2; }

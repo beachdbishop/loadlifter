@@ -174,13 +174,14 @@ ul:where(.is-style-default, :not([class]),
 .is-style-circle > *,
 .is-style-circle-red > *,
 .is-style-circle-blue > * {
-	aspect-ratio: 1 / 1;
+	/* aspect-ratio: 1 / 1; */
 	font-size: 1.125rem;
 	font-weight: 700;
   line-height: 1.375;
 	text-align: center;
 	color: rgb(255 255 255 / 0.8);
 	width: 128px;
+	height: 128px;
 	display: flex;
 	align-items: center;
 	justify-content: center;
@@ -237,7 +238,7 @@ ul:where(.is-style-default, :not([class]),
 .is-style-split-circle > *,
 .is-style-split-circle-red > *,
 .is-style-split-circle-blue > * {
-	aspect-ratio: 1 / 1;
+	/* aspect-ratio: 1 / 1; */
 	font-weight: 700;
 	font-size: 1.25rem/* 20px */;
 	line-height: 1.375;
@@ -245,6 +246,7 @@ ul:where(.is-style-default, :not([class]),
 	color: var(--color-neutral-200);
 	display: flex;
 	width: 200px;
+	height: 200px;
 	align-items: center;
 	justify-content: center;
 	border-radius: 9999px;
