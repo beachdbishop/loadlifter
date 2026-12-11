@@ -14,7 +14,7 @@ if ( ! defined( 'LL_VERSION' ) ) {
 		*
 		* This is used primarily for cache busting. If you use `npm run bundle` to create your production build, the value below will be replaced in the generated zip file with a timestamp, converted to base 36.
 		*/
-	define( 'LL_VERSION', '3.8.7' );
+	define( 'LL_VERSION', '3.8.8' );
 }
 
 if ( ! defined( 'LL_COMPANY_LEGAL_NAME' ) ) {
@@ -255,6 +255,12 @@ function ll_load_admin_styles() {
 
 	wp_enqueue_style( 'll-admin', get_template_directory_uri() . '/admin.css' );
 }
+
+
+/**
+ * Disable WP 7.2's stupid 'random' feature
+ */
+add_filter( 'wp_enable_random_content_redirect', '__return_false' );
 
 
 /**
