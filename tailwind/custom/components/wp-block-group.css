@@ -10,7 +10,7 @@
 
 :root :where(.img-grid) {
 	display: grid;
-	gap: --spacing(16);
+	gap: --spacing(12);
 	justify-items: safe center;
 	align-items: center;
 	place-content: center;
