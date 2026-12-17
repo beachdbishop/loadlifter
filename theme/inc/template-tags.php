@@ -423,7 +423,8 @@ if ( ! function_exists( 'll_better_page_hero' ) ) :
 							<?php echo esc_html( $h1 ); ?>
 						</h1>
 						<?php if ( !empty( $h2 ) ) { ?>
-							<p class="font-head text-2xl leading-none text-pretty text-shadow-lg/50 text-orient-400!  |  md:max-w-5xl lg:text-4xl lg:print:text-base! print:text-black!">
+							<!-- p class="font-head text-2xl leading-none text-pretty text-shadow-lg/50 text-orient-400!  |  md:max-w-5xl lg:text-4xl lg:print:text-base! print:text-black!" -->
+							<p class="font-head text-2xl leading-none text-pretty text-shadow-lg/50 text-orient-400!  |  lg:text-4xl lg:print:text-base! print:text-black!">
 								<?php echo esc_html( $h2 ); ?>
 							</p>
 						<?php } ?>
